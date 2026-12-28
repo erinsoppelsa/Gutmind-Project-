@@ -1,0 +1,8 @@
+.DS_Store
+.RData
+.Rhistory
+.Rproj.user/
+~$*
+.~*
+
+Wallen_network_ready.rds
